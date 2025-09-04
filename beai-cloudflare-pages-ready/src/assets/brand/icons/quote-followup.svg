@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Quote follow-up</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Quote document -->
+    <rect x="8" y="8" width="24" height="32" rx="2"/>
+    <path d="M14 16h12M14 20h10M14 24h12M14 28h8"/>
+    <!-- Price/amount -->
+    <rect x="14" y="32" width="12" height="4" rx="1" fill="#5B7CFF" opacity="0.2"/>
+    <text x="20" y="35" font-size="8" text-anchor="middle" fill="#5B7CFF">£XXX</text>
+    <!-- Follow-up arrow -->
+    <path d="M36 24l8 4-8 4"/>
+    <path d="M32 28h8"/>
+    <!-- Follow-up message -->
+    <path d="M48 16c0-2 2-4 4-4h8c2 0 4 2 4 4v8c0 2-2 4-4 4h-2l-3 3v-3h-3c-2 0-4-2-4-4v-8z"/>
+    <path d="M52 20h4M52 22h3"/>
+    <!-- Ready to proceed indicator -->
+    <path d="M50 32l2 2 4-4" stroke="#22C55E"/>
+    <!-- Payment/deposit link -->
+    <rect x="40" y="40" width="20" height="12" rx="2"/>
+    <path d="M46 44h8M46 46h6"/>
+    <!-- Card/payment icon -->
+    <rect x="46" y="48" width="8" height="2" rx="1" fill="#5B7CFF"/>
+    <!-- Success conversion -->
+    <circle cx="56" cy="8" r="3" fill="#22C55E"/>
+    <path d="M54 8l1 1 2-2" stroke="white" stroke-width="1"/>
+  </g>
+</svg>

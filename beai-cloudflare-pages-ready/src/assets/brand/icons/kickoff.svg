@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Kickoff and setup</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rocket launch -->
+    <path d="M32 8l-4 24h8l-4-24z"/>
+    <path d="M28 32l-6 4v8l6-4M36 32l6 4v8l-6-4"/>
+    <circle cx="32" cy="20" r="2" fill="#5B7CFF"/>
+    <!-- Launch pad -->
+    <path d="M16 44h32"/>
+    <rect x="20" y="44" width="4" height="8"/>
+    <rect x="40" y="44" width="4" height="8"/>
+    <!-- Speed lines -->
+    <path d="M8 16h8M8 24h6M8 32h8"/>
+    <!-- Stars/particles -->
+    <circle cx="48" cy="12" r="1" fill="#5B7CFF"/>
+    <circle cx="52" cy="20" r="1" fill="#5B7CFF"/>
+    <circle cx="44" cy="28" r="1" fill="#5B7CFF"/>
+  </g>
+</svg>

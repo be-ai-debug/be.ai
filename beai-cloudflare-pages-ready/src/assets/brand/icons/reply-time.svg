@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Reply time KPI</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clock face -->
+    <circle cx="32" cy="32" r="16"/>
+    <circle cx="32" cy="32" r="2" fill="#5B7CFF"/>
+    <!-- Clock hands showing speed -->
+    <path d="M32 32v-8M32 32h6"/>
+    <!-- Speed lines around clock -->
+    <path d="M16 16l4 4M48 16l-4 4M16 48l4-4M48 48l-4-4"/>
+    <!-- Fast reply indicator -->
+    <path d="M8 32h8M56 32h-8"/>
+    <!-- "60s" label -->
+    <text x="32" y="56" font-size="8" text-anchor="middle" fill="#5B7CFF">~60s</text>
+    <!-- Message bubbles showing quick response -->
+    <rect x="20" y="8" width="8" height="6" rx="2" fill="#5B7CFF" opacity="0.2"/>
+    <rect x="36" y="10" width="8" height="6" rx="2" fill="#5B7CFF"/>
+    <!-- Arrow showing improvement -->
+    <path d="M12 20l4-4-4-4"/>
+  </g>
+</svg>

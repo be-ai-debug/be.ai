@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Go live and launch</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Live broadcast circle -->
+    <circle cx="32" cy="32" r="16"/>
+    <circle cx="32" cy="32" r="8" fill="#5B7CFF" opacity="0.1"/>
+    <circle cx="32" cy="32" r="4" fill="#5B7CFF"/>
+    <!-- Play button -->
+    <path d="M28 26l8 6-8 6V26z" fill="#F8FAFF"/>
+    <!-- Broadcast waves -->
+    <path d="M12 20c8-8 20-8 28 0M12 44c8 8 20 8 28 0"/>
+    <path d="M52 20c-8-8-20-8-28 0M52 44c-8 8-20 8-28 0"/>
+    <!-- Status indicators -->
+    <circle cx="8" cy="8" r="2" fill="#22C55E"/>
+    <circle cx="56" cy="8" r="2" fill="#22C55E"/>
+    <text x="8" y="20" font-size="8" text-anchor="middle" fill="#5B7CFF">LIVE</text>
+  </g>
+</svg>

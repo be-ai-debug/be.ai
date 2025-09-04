@@ -1,0 +1,49 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Reviews KPI</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Review platform screens -->
+    <rect x="8" y="12" width="12" height="16" rx="2"/>
+    <rect x="24" y="12" width="12" height="16" rx="2"/>
+    <rect x="40" y="12" width="12" height="16" rx="2"/>
+    <!-- 5-star ratings -->
+    <g fill="#FFD700" stroke="#FFD700" stroke-width="1">
+      <!-- Screen 1 stars -->
+      <path d="M10 16l1 2h2l-1.5 1.5 0.5 2-2-1-2 1 0.5-2L7 18h2l1-2z"/>
+      <path d="M12 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L10.5 17h1l0.5-1z"/>
+      <path d="M14 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L12.5 17h1l0.5-1z"/>
+      <path d="M16 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L14.5 17h1l0.5-1z"/>
+      <path d="M18 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L16.5 17h1l0.5-1z"/>
+      
+      <!-- Screen 2 stars -->
+      <path d="M26 16l1 2h2l-1.5 1.5 0.5 2-2-1-2 1 0.5-2L23 18h2l1-2z"/>
+      <path d="M28 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L26.5 17h1l0.5-1z"/>
+      <path d="M30 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L28.5 17h1l0.5-1z"/>
+      <path d="M32 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L30.5 17h1l0.5-1z"/>
+      <path d="M34 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L32.5 17h1l0.5-1z"/>
+      
+      <!-- Screen 3 stars -->
+      <path d="M42 16l1 2h2l-1.5 1.5 0.5 2-2-1-2 1 0.5-2L39 18h2l1-2z"/>
+      <path d="M44 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L42.5 17h1l0.5-1z"/>
+      <path d="M46 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L44.5 17h1l0.5-1z"/>
+      <path d="M48 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L46.5 17h1l0.5-1z"/>
+      <path d="M50 16l0.5 1h1l-0.75 0.75 0.25 1-1-0.5-1 0.5 0.25-1L48.5 17h1l0.5-1z"/>
+    </g>
+    <!-- Review text lines -->
+    <path d="M10 22h8M10 24h6"/>
+    <path d="M26 22h8M26 24h6"/>
+    <path d="M42 22h8M42 24h6"/>
+    <!-- Growth indicator -->
+    <path d="M16 40c8-8 24-8 32 0"/>
+    <path d="M24 48l8-8 8 8"/>
+    <!-- Steady stream indicator -->
+    <circle cx="20" cy="52" r="1" fill="#5B7CFF"/>
+    <circle cx="24" cy="56" r="1" fill="#5B7CFF"/>
+    <circle cx="28" cy="52" r="1" fill="#5B7CFF"/>
+    <circle cx="32" cy="56" r="1" fill="#5B7CFF"/>
+    <circle cx="36" cy="52" r="1" fill="#5B7CFF"/>
+    <circle cx="40" cy="56" r="1" fill="#5B7CFF"/>
+    <circle cx="44" cy="52" r="1" fill="#5B7CFF"/>
+    <!-- "STEADY" label -->
+    <text x="32" y="64" font-size="6" text-anchor="middle" fill="#5B7CFF">STEADY STREAM</text>
+  </g>
+</svg>

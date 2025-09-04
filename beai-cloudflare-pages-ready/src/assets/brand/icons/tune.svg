@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Tuning and optimization</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Equalizer/tuning bars -->
+    <path d="M16 12v40M24 20v24M32 8v48M40 16v32M48 24v16"/>
+    <!-- Slider controls -->
+    <circle cx="16" cy="20" r="3" fill="#5B7CFF"/>
+    <circle cx="24" cy="32" r="3" fill="#5B7CFF"/>
+    <circle cx="32" cy="24" r="3" fill="#5B7CFF"/>
+    <circle cx="40" cy="28" r="3" fill="#5B7CFF"/>
+    <circle cx="48" cy="36" r="3" fill="#5B7CFF"/>
+    <!-- Optimization arrow -->
+    <path d="M8 8l4 4-4 4"/>
+    <path d="M56 8l-4 4 4 4"/>
+    <!-- Performance indicator -->
+    <path d="M24 8c4 0 8 2 8 6s-4 6-8 6"/>
+    <circle cx="26" cy="10" r="1" fill="#5B7CFF"/>
+  </g>
+</svg>

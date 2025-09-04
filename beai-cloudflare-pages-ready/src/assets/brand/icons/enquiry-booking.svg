@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Enquiry to booking conversion</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Message/enquiry -->
+    <path d="M8 16c0-4 3-6 6-6h20c3 0 6 2 6 6v12c0 4-3 6-6 6h-4l-6 6v-6h-10c-3 0-6-2-6-6V16z"/>
+    <path d="M16 20h12M16 26h8"/>
+    <!-- Arrow conversion -->
+    <path d="M44 24l8 4-8 4"/>
+    <path d="M40 28h8"/>
+    <!-- Calendar/booking -->
+    <rect x="46" y="36" width="16" height="16" rx="2"/>
+    <path d="M50 32v8M58 32v8"/>
+    <path d="M46 42h16"/>
+    <!-- Calendar grid -->
+    <path d="M50 46h2M54 46h2M58 46h2"/>
+    <path d="M50 50h2M54 50h2M58 50h2"/>
+    <!-- Checkmark for confirmed booking -->
+    <circle cx="54" cy="48" r="1" fill="#22C55E"/>
+  </g>
+</svg>

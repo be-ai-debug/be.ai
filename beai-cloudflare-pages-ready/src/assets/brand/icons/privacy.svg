@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Privacy policy</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Shield for privacy protection -->
+    <path d="M32 8l-16 6v14c0 10 16 20 16 20s16-10 16-20V14l-16-6z"/>
+    <!-- Lock symbol inside shield -->
+    <rect x="26" y="22" width="12" height="10" rx="2"/>
+    <path d="M28 22v-4c0-2.2 1.8-4 4-4s4 1.8 4 4v4"/>
+    <!-- Eye symbol for privacy -->
+    <ellipse cx="32" cy="40" rx="8" ry="4"/>
+    <circle cx="32" cy="40" r="2" fill="#5B7CFF"/>
+    <!-- Privacy protection rays -->
+    <path d="M20 12l-4-4M44 12l4-4M16 32l-8 0M48 32l8 0"/>
+    <!-- Document corner -->
+    <rect x="8" y="48" width="12" height="12" rx="2"/>
+    <path d="M12 52h4M12 54h3M12 56h4"/>
+  </g>
+</svg>

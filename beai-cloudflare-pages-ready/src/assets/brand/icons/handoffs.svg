@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Handoffs KPI</title>
+  <g stroke="#5B7CFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- AI agent (left) -->
+    <circle cx="16" cy="20" r="8"/>
+    <circle cx="14" cy="18" r="1" fill="#5B7CFF"/>
+    <circle cx="18" cy="18" r="1" fill="#5B7CFF"/>
+    <path d="M14 22c1 1 2 1 4 0"/>
+    <!-- Robot indicator -->
+    <rect x="12" y="10" width="8" height="4" rx="1" fill="#5B7CFF" opacity="0.2"/>
+    <!-- Handoff document/notes -->
+    <rect x="32" y="16" width="16" height="20" rx="2"/>
+    <path d="M36 22h8M36 26h6M36 30h8M36 34h4"/>
+    <!-- Clean data indicator -->
+    <circle cx="44" cy="12" r="2" fill="#22C55E"/>
+    <path d="M43 12l1 1 2-2" stroke="white" stroke-width="1"/>
+    <!-- Human agent (right) -->
+    <circle cx="56" cy="44" r="8"/>
+    <circle cx="54" cy="42" r="1" fill="#5B7CFF"/>
+    <circle cx="58" cy="42" r="1" fill="#5B7CFF"/>
+    <path d="M54 46c1 1 2 1 4 0"/>
+    <!-- Transfer arrows -->
+    <path d="M24 20l8 4-2 0v4h4v-4l2 0z"/>
+    <path d="M48 32l8 4-2 0v4h4v-4l2 0z"/>
+    <!-- CRM sync indicator -->
+    <rect x="48" y="56" width="16" height="6" rx="1" fill="#5B7CFF" opacity="0.1"/>
+    <text x="56" y="60" font-size="6" text-anchor="middle" fill="#5B7CFF">CRM SYNC</text>
+  </g>
+</svg>
